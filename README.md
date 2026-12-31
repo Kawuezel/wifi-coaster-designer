@@ -27,3 +27,9 @@ Release candidate 1.0 – physical print validation in progress.
 ## Created by
 
 [Kawuezel](https://www.printables.com/@Kawuezel)
+
+## Usage and licensing
+
+WiFi Coaster Designer is free to use for creating and printing your own customized Wi-Fi coasters.
+
+The original application code is not released under an open-source license. Bundled third-party components remain subject to their respective licenses.
