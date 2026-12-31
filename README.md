@@ -22,7 +22,8 @@ Please note that generated print files contain the encoded Wi-Fi credentials.
 
 ## Project status
 
-Release candidate 1.0 – physical print validation in progress.
+Version 1.0 – Released.
+Physical print validation and QR code scanning successfully completed.
 
 ## Created by
 
