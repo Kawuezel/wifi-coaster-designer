@@ -1,2 +1,29 @@
-# wifi-coaster-designer
-Customizable multicolour WiFi QR code coaster generator
+# WiFi Coaster Designer
+
+Create your own customizable, multicolour, 3D-printable Wi-Fi QR code coaster directly in your browser.
+
+## Features
+
+- Automatic Wi-Fi QR code generation
+- Customizable dimensions, corner radius and frame width
+- Independent colour selection for up to four colours
+- Optional Wi-Fi symbol
+- Live model preview
+- Face-down printing with a flush colour inlay
+- 3MF and multipart STL export
+- Fully local processing of Wi-Fi credentials
+- No installation or registration required
+
+## Privacy
+
+Your Wi-Fi credentials are processed locally in your browser. The application does not transmit or store them.
+
+Please note that generated print files contain the encoded Wi-Fi credentials.
+
+## Project status
+
+Release candidate 1.0 – physical print validation in progress.
+
+## Created by
+
+[Kawuezel](https://www.printables.com/@Kawuezel)
